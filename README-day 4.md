@@ -40,7 +40,7 @@ Today I covered two things: the theory of state and caching on the web, and Leve
 
 Course roadmap:
 
-![Agentic AI course roadmap](agenticAiCource/images/course-roadmap.png)
+![Agentic AI course roadmap](agenticAiCourse/images/course-roadmap.png)
 
 | Level | Topic | Status |
 |-------|-------|--------|
@@ -62,7 +62,7 @@ Course roadmap:
 - **LangChain:** a framework that makes it easier to connect LLMs with prompts, tools and data. It will be used more in the next levels.
 
 ### What I built
-Code: [`agenticAiCource/level1/index.js`](agenticAiCource/level1/index.js)
+Code: [`agenticAiCourse/level1/index.js`](agenticAiCourse/level1/index.js)
 
 - Set up a Node.js + Express project (ES modules, `nodemon` for dev).
 - Stored the API key in a `.env` file with `dotenv` (`.env` is in `.gitignore`, so the key is not pushed).
@@ -71,7 +71,7 @@ Code: [`agenticAiCource/level1/index.js`](agenticAiCource/level1/index.js)
 
 To run it:
 ```bash
-cd agenticAiCource/level1
+cd agenticAiCourse/level1
 npm install
 # create a .env file with GEMINI_API_KEY=your_key
 npm run dev
