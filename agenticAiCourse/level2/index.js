@@ -87,8 +87,9 @@ const model=new ChatGoogle("gemini-3.5-flash-lite").bindTools(tools)
 const toolNode= new ToolNode(tools)
 
 const agent=async (state)=> {
-   const result=await model.invoke(state.messages)
-
+   const result=await model.invoke(
+    state.messages
+   )
    return {
        messages:[result]
    }
@@ -119,6 +120,7 @@ const graph=new StateGraph(MessagesAnnotation)
 .addEdge("__start__","agent")
 .addConditionalEdges("agent",shouldContinue)
 .addEdge("tool_node","agent")
+.addEdge("tool_node", "agent")
 .compile()
 
 // app.post("/chat", async (req, res) => {
